@@ -1,0 +1,64 @@
+organizations:
+  - id: ig_sbras
+    name: "Институт географии им. В.Б. Сочавы СО РАН"
+    short_name: "ИГ СО РАН"
+    official_site: "https://www.igsbras.ru/"
+    start_url: "https://www.igsbras.ru/sveden"
+    search_names: ["Институт географии СО РАН", "Институт географии имени В.Б. Сочавы"]
+    is_educational_organization: false
+  - id: mpei
+    name: "Национальный исследовательский университет «МЭИ»"
+    short_name: "МЭИ"
+    official_site: "https://www.mpei.ru/"
+    start_url: "https://www.mpei.ru/sveden"
+    search_names: ["Московский энергетический институт", "НИУ МЭИ"]
+    is_educational_organization: true
+  - id: tpu
+    name: "Национальный исследовательский Томский политехнический университет"
+    short_name: "ТПУ"
+    official_site: "https://tpu.ru/"
+    start_url: "https://tpu.ru/sveden"
+    search_names: ["Томский политехнический университет", "НИ ТПУ", "Политех"]
+    is_educational_organization: true
+  - id: nstu
+    name: "Новосибирский государственный технический университет"
+    short_name: "НГТУ (НЭТИ)"
+    official_site: "https://www.nstu.ru/"
+    start_url: "https://www.nstu.ru/sveden"
+    search_names: ["НГТУ", "НГТУ НЭТИ", "Новосибирский государственный технический университет"]
+    is_educational_organization: true
+  - id: tsu
+    name: "Национальный исследовательский Томский государственный университет"
+    short_name: "ТГУ"
+    official_site: "https://www.tsu.ru/"
+    start_url: "https://www.tsu.ru/sveden"
+    search_names: ["Томский государственный университет", "НИ ТГУ"]
+    is_educational_organization: true
+  - id: isu
+    name: "Иркутский государственный университет"
+    short_name: "ИГУ"
+    official_site: "https://isu.ru/"
+    start_url: "https://isu.ru/sveden/common/"
+    search_names: ["Иркутский государственный университет", "ИГУ", "Irkutsk State University"]
+    is_educational_organization: true
+  - id: usptu
+    name: "Уфимский государственный нефтяной технический университет"
+    short_name: "УГНТУ"
+    official_site: "https://rusoil.net/"
+    start_url: "https://rusoil.net/sveden"
+    search_names: ["УГНТУ", "Уфимский нефтяной университет"]
+    is_educational_organization: true
+  - id: mgsu
+    name: "Национальный исследовательский Московский государственный строительный университет"
+    short_name: "МГСУ"
+    official_site: "https://mgsu.ru/"
+    start_url: "https://mgsu.ru/sveden"
+    search_names: ["Московский государственный строительный университет", "НИУ МГСУ"]
+    is_educational_organization: true
+  - id: mephi
+    name: "Национальный исследовательский ядерный университет «МИФИ»"
+    short_name: "НИЯУ МИФИ"
+    official_site: "https://mephi.ru/"
+    start_url: "https://mephi.ru/sveden"
+    search_names: ["МИФИ", "НИЯУ МИФИ", "Национальный исследовательский ядерный университет"]
+    is_educational_organization: true
