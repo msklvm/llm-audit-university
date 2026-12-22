@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "org-research-agent"
+version = "0.1.0"
+description = "Исследовательский агент для сравнения знаний LLM об организациях"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+  "SQLAlchemy>=2.0,<3.0",
+  "python-dotenv>=1.0,<2.0",
+  "PyYAML>=6.0,<7.0",
+  "httpx>=0.27,<1.0",
+  "psycopg[binary]>=3.2,<4.0",
+  "reportlab>=4.2,<5.0",
+]
+
+[project.optional-dependencies]
+collector = ["beautifulsoup4>=4.12,<5.0", "pypdf>=5.0,<7.0"]
+dev = ["pytest>=8.0,<9.0", "ruff>=0.9,<1.0"]
+
+[project.scripts]
+org-research = "org_research_agent.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
